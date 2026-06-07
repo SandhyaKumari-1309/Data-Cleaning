@@ -1,1 +1,1 @@
-# Data-Cleaning
+This project focuses on cleaning and preprocessing raw data using Python. It includes handling missing values, removing duplicates, standardizing formats, and preparing datasets for analysis using Pandas and NumPy.
